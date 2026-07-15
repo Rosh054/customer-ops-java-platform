@@ -1,0 +1,18 @@
+# Java / Maven
+backend/target/
+**/.mvn/
+*.class
+*.jar
+*.war
+*.iml
+.idea/
+.vscode/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / env
+.DS_Store
+.env
+*.log
